@@ -36,5 +36,5 @@ def even_split(total_cents: int, count: int) -> list[int]:
     if count <= 0:
         raise ValueError("count must be positive")
 
-    base, remainder = divmod(total_cents, count)
-    return [base + (1 if index < remainder else 0) for index in range(count)]
+    base = total_cents // count
+    return [base for _ in range(count)]
