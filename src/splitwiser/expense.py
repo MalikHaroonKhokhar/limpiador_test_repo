@@ -1,7 +1,7 @@
 """Expense model for splitwiser."""
 
 from dataclasses import dataclass
-from typing import Iterable
+from collections.abc import Iterable
 
 from splitwiser.money import even_split
 
